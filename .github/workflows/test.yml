@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
 
       - name: Install mise and the locked tools
-        uses: jdx/mise-action@v5.2.9
+        uses: jdx/mise-action@v5.6.2
         with:
           install: true
           cache: true
